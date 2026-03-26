@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Fraunces';
+  src: url('/assets/fonts/Fraunces.woff2') format('woff2');
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Figtree';
+  src: url('/assets/fonts/Figtree.woff2') format('woff2');
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    /* Warm cream background */
+    --background: 0.97 0.01 75;
+    --foreground: 0.18 0.02 50;
+    /* Card slightly warmer white */
+    --card: 0.99 0.005 75;
+    --card-foreground: 0.18 0.02 50;
+    --popover: 0.99 0.005 75;
+    --popover-foreground: 0.18 0.02 50;
+    /* Terracotta primary */
+    --primary: 0.55 0.14 38;
+    --primary-foreground: 0.98 0.01 75;
+    /* Warm stone secondary */
+    --secondary: 0.93 0.02 75;
+    --secondary-foreground: 0.25 0.03 50;
+    --muted: 0.91 0.02 75;
+    --muted-foreground: 0.52 0.04 50;
+    /* Warm sand accent */
+    --accent: 0.88 0.05 80;
+    --accent-foreground: 0.18 0.02 50;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.87 0.02 75;
+    --input: 0.87 0.02 75;
+    --ring: 0.55 0.14 38;
+    --chart-1: 0.55 0.14 38;
+    --chart-2: 0.6 0.12 155;
+    --chart-3: 0.65 0.1 250;
+    --chart-4: 0.70 0.15 85;
+    --chart-5: 0.63 0.16 20;
+    --sidebar: 0.97 0.01 75;
+    --sidebar-foreground: 0.18 0.02 50;
+    --sidebar-primary: 0.55 0.14 38;
+    --sidebar-primary-foreground: 0.98 0.01 75;
+    --sidebar-accent: 0.88 0.05 80;
+    --sidebar-accent-foreground: 0.18 0.02 50;
+    --sidebar-border: 0.87 0.02 75;
+    --sidebar-ring: 0.55 0.14 38;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+    font-feature-settings: 'kern' 1, 'liga' 1;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .line-clamp-3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}

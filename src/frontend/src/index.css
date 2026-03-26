@@ -1,0 +1,139 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Plus+Jakarta+Sans:wght@300..700&display=swap");
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("/assets/fonts/BricolageGrotesque.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "General Sans";
+  src: url("/assets/fonts/GeneralSans.woff2") format("woff2");
+  font-weight: 200 700;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Navy blue institutional palette */
+    --background: 0.975 0.005 240;
+    --foreground: 0.18 0.03 240;
+
+    --card: 1 0 0;
+    --card-foreground: 0.18 0.03 240;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.18 0.03 240;
+
+    /* Deep navy primary */
+    --primary: 0.32 0.08 240;
+    --primary-foreground: 0.98 0 0;
+
+    /* Teal accent secondary */
+    --secondary: 0.94 0.02 195;
+    --secondary-foreground: 0.25 0.06 220;
+
+    --muted: 0.95 0.01 240;
+    --muted-foreground: 0.52 0.02 240;
+
+    /* Teal accent */
+    --accent: 0.55 0.12 195;
+    --accent-foreground: 0.98 0 0;
+
+    --destructive: 0.55 0.22 22;
+    --destructive-foreground: 0.98 0 0;
+
+    --border: 0.88 0.02 240;
+    --input: 0.88 0.02 240;
+    --ring: 0.32 0.08 240;
+
+    --radius: 0.5rem;
+
+    --chart-1: 0.55 0.12 195;
+    --chart-2: 0.48 0.15 240;
+    --chart-3: 0.62 0.1 155;
+    --chart-4: 0.7 0.13 60;
+    --chart-5: 0.6 0.18 22;
+
+    --sidebar: 0.22 0.05 240;
+    --sidebar-foreground: 0.9 0.02 240;
+    --sidebar-primary: 0.55 0.12 195;
+    --sidebar-primary-foreground: 0.98 0 0;
+    --sidebar-accent: 0.3 0.05 240;
+    --sidebar-accent-foreground: 0.9 0.02 240;
+    --sidebar-border: 0.28 0.04 240;
+    --sidebar-ring: 0.55 0.12 195;
+  }
+
+  .dark {
+    --background: 0.13 0.03 240;
+    --foreground: 0.93 0.02 240;
+
+    --card: 0.17 0.03 240;
+    --card-foreground: 0.93 0.02 240;
+
+    --popover: 0.17 0.03 240;
+    --popover-foreground: 0.93 0.02 240;
+
+    --primary: 0.55 0.12 195;
+    --primary-foreground: 0.13 0.03 240;
+
+    --secondary: 0.22 0.04 240;
+    --secondary-foreground: 0.88 0.02 240;
+
+    --muted: 0.22 0.04 240;
+    --muted-foreground: 0.62 0.03 240;
+
+    --accent: 0.55 0.12 195;
+    --accent-foreground: 0.13 0.03 240;
+
+    --destructive: 0.6 0.2 22;
+    --destructive-foreground: 0.98 0 0;
+
+    --border: 0.26 0.04 240;
+    --input: 0.26 0.04 240;
+    --ring: 0.55 0.12 195;
+
+    --sidebar: 0.15 0.03 240;
+    --sidebar-foreground: 0.88 0.02 240;
+    --sidebar-primary: 0.55 0.12 195;
+    --sidebar-primary-foreground: 0.13 0.03 240;
+    --sidebar-accent: 0.22 0.04 240;
+    --sidebar-accent-foreground: 0.88 0.02 240;
+    --sidebar-border: 0.22 0.04 240;
+    --sidebar-ring: 0.55 0.12 195;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .section-card {
+    @apply bg-card rounded-xl border border-border shadow-sm;
+  }
+
+  .section-header {
+    @apply flex items-center gap-3 pb-4 mb-6 border-b border-border;
+  }
+
+  .section-number {
+    @apply w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold text-primary-foreground bg-primary flex-shrink-0;
+  }
+
+  .field-error {
+    @apply text-destructive text-xs mt-1 flex items-center gap-1;
+  }
+}
